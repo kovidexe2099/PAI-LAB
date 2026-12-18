@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="AI Workflow - 9 Layers" id="PDJbG5RpIUGaUwC7flh0">
+    <mxGraphModel dx="1412" dy="978" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;fontStyle=1;" value="Business Problem" vertex="1">
+          <mxGeometry height="60" width="180" x="625" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ML Problem Framing" vertex="1">
+          <mxGeometry height="60" width="180" x="625" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Data Collection" vertex="1">
+          <mxGeometry height="60" width="180" x="625" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Data Integration" vertex="1">
+          <mxGeometry height="60" width="180" x="625" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Data Preparation and Cleaning" vertex="1">
+          <mxGeometry height="60" width="180" x="625" y="660" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Data Visualization and Analysis" vertex="1">
+          <mxGeometry height="60" width="180" x="625" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Feature Engineering" vertex="1">
+          <mxGeometry height="60" width="180" x="625" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Model Training and Parameter Tuning" vertex="1">
+          <mxGeometry height="60" width="180" x="625" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Model Evaluation" vertex="1">
+          <mxGeometry height="60" width="180" x="625" y="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-11" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Are Business Goals Met?" vertex="1">
+          <mxGeometry height="100" width="200" x="615" y="1160" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Model Deployment" vertex="1">
+          <mxGeometry height="60" width="180" x="975" y="1175" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-13" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Predictions" vertex="1">
+          <mxGeometry height="60" width="180" x="975" y="1280" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Monitoring and Debugging" vertex="1">
+          <mxGeometry height="60" width="180" x="975" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Data Augmentation" vertex="1">
+          <mxGeometry height="60" width="180" x="305" y="1180" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-16" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-2" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-17" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-3" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-18" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-4" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-19" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-5" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-20" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-6" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-21" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-7" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-22" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-8" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-23" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-9" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-24" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-10" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-25" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-11" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-12" value="YES">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-26" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-12" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-27" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-13" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-28" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-11" style="endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-15" value="NO">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-29" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-14" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-4" value="Re-training">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1275" y="1410" />
+              <mxPoint x="1275" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Fpl-3tbpPip-gu_JamUF-30" edge="1" parent="1" source="Fpl-3tbpPip-gu_JamUF-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=block;html=1;" target="Fpl-3tbpPip-gu_JamUF-4" value="Improve Data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="385" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
